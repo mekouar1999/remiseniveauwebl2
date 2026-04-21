@@ -1,4 +1,3 @@
-console.log('bonjour ziyad')
 
 const navbarrr = document.getElementById('navbarrr');
 console.log(navbarrr)
