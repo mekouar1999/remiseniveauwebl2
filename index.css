@@ -1,0 +1,67 @@
+h1{
+    text-align: center;
+}
+
+.rectangle{
+    width: 70px;
+    height: 7px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    
+}
+
+.toogle{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    display: none;
+}
+
+body{
+    background-color: black;
+}
+
+li,a{
+    color: white;
+    text-decoration: none;
+    list-style: none;
+}
+
+ul{
+    display: flex;
+    gap: 100px;
+    justify-content: space-around;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    align-items: center;
+}
+
+@media screen and (max-width: 500px) {
+    .toogle{
+        display: flex;
+    }
+
+    ul{
+        flex-direction: column;
+    }
+       .navbar {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100vh;
+        text-align: center;
+        gap: 12rem;
+        display: none;
+    }
+
+    .close{
+        display: flex;
+    }
+}
